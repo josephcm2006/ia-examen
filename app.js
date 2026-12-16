@@ -3,7 +3,7 @@ const QUESTIONS = [
   {
     id: "t1-b1",
     section: "Bloque 1 · Base 1",
-    type: "single",
+    type: "multiple",
     prompt: "¿Cuál o cuáles de las siguientes afirmaciones es o son correctas?",
     options: [
       { key: "A", text: "El acrónimo REAS para especificar un entorno de trabajo representa: Rendimiento, Entorno, Actuadores y Sensores." },
@@ -11,13 +11,13 @@ const QUESTIONS = [
       { key: "C", text: "Un entorno es estocástico si el siguiente estado del medio está totalmente determinado por el estado actual y la acción ejecutada por el agente." },
       { key: "D", text: "En un entorno episódico, la elección de la acción en el episodio actual depende directamente de las decisiones y acciones tomadas en episodios previos." }
     ],
-    correct: ["B"],
-    explanation: "La opción B define un entorno totalmente observable. El acrónimo correcto es PEAS; un entorno determinista (no estocástico) es el que queda determinado por estado y acción; y en un entorno episódico cada episodio es independiente."
+    correct: ["A", "B"],
+    explanation: "Tanto A como B son correctas: en español (Russell & Norvig), PEAS se traduce como REAS (Rendimiento, Entorno, Actuadores y Sensores), y B define exactamente un entorno totalmente observable. C es falsa porque describe un entorno determinista (no estocástico), y D es falsa porque en un entorno episódico cada episodio es independiente."
   },
   {
     id: "t1-b2",
     section: "Bloque 1 · Base 2",
-    type: "single",
+    type: "multiple",
     prompt: "¿Cuál o cuáles de las siguientes afirmaciones es o son correctas?",
     options: [
       { key: "A", text: "Los silogismos de Aristóteles son esquemas que siempre llegan a conclusiones correctas si se parte de premisas correctas." },
@@ -25,8 +25,8 @@ const QUESTIONS = [
       { key: "C", text: "Un micromundo es un programa capaz de encontrar una solución nueva." },
       { key: "D", text: "La inteligencia artificial es una ciencia nueva que empezó poco después de la Segunda Guerra Mundial." }
     ],
-    correct: ["A"],
-    explanation: "Un silogismo válido parte de premisas verdaderas para llegar a conclusiones válidas/correctas."
+    correct: ["A", "D"],
+    explanation: "A y D son correctas según el capítulo 1 de Russell & Norvig: los silogismos válidos llevan a conclusiones correctas si parten de premisas correctas, y la IA es una ciencia nueva cuyo trabajo formal empezó poco después de la Segunda Guerra Mundial. B es falsa (manipular objetos corresponde a la robótica, no a visión computacional) y C es falsa (un micromundo es un entorno simplificado o restringido)."
   },
   {
     id: "t1-b3",
@@ -64,7 +64,12 @@ const QUESTIONS = [
     section: "Bloque 1 · Base 5",
     type: "text",
     prompt: "Defina la Inteligencia Artificial.",
-    keywords: ["inteligencia", "aprender", "razonar", "percibir", "decidir", "agente", "problema", "tarea", "autónoma", "racional"],
+    keywords: [
+      "inteligencia", "ciencia", "computacion", "informatica", "maquina", "sistema",
+      "programa", "software", "agente", "aprender", "razonar", "pensar", "actuar",
+      "percibir", "decidir", "entorno", "problema", "tarea", "autonoma", "racional",
+      "humano", "simular", "conocimiento", "capacidad"
+    ],
     modelAnswer: "Rama de la informática y ciencias de la computación enfocada en construir sistemas o agentes capaces de percibir su entorno, razonar, aprender de la experiencia, resolver problemas y actuar de forma racional o autónoma para alcanzar objetivos."
   },
   {
