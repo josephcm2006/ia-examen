@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examen de IA nos van a follar como no tenemos idea</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="tech-bg" aria-hidden="true"></canvas>
+  <div class="tech-grid" aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="card header">
+      <div>
+        <span class="badge">Evaluación Interactiva</span>
+        <h1>El examen de IA nos va a coger el culo</h1>
+        <p class="subtitle">Algunas preguntas que se iran actualizando para que no te quedes en ia cabron.</p>
+      </div>
+    </header>
+
+    <!-- Pantalla del examen (inicia directamente sin pedir nombre) -->
+    <section id="exam-screen">
+      <div class="card top-bar">
+        <div class="live-stats">
+          <span class="stat-pill stat-ok" id="live-score-pill">Aciertos: 0</span>
+          <span class="stat-pill" id="answered-pill">Verificadas: 0 / 14</span>
+        </div>
+        <div class="progress-wrap">
+          <span id="progress-text">Pregunta 1 de 14</span>
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="question-container" class="card"></div>
+
+      <div class="nav-buttons">
+        <button type="button" id="prev-btn" class="btn btn-secondary">Anterior</button>
+        <button type="button" id="next-btn" class="btn btn-primary">Siguiente</button>
+        <button type="button" id="submit-btn" class="btn btn-success hidden">Finalizar y calificar</button>
+      </div>
+    </section>
+
+    <!-- Pantalla de resultados -->
+    <section id="result-screen" class="card hidden">
+      <h2>Resultado — Examen de IA</h2>
+      <div class="score-box">
+        <p class="score-student" id="result-student">Evaluación completada</p>
+        <div class="score-number" id="result-score">0 / 14</div>
+        <p class="score-percent" id="result-percent"></p>
+      </div>
+
+      <div id="review-container" class="review-list"></div>
+
+      <div class="nav-buttons">
+        <button type="button" id="retry-btn" class="btn btn-primary">Realizar otro intento</button>
+      </div>
+    </section>
+
+    <!-- Tablero público de puntuaciones -->
+    <section class="card leaderboard">
+      <div class="leaderboard-header">
+        <h2>Puntuaciones recientes</h2>
+        <button type="button" id="refresh-scores-btn" class="btn btn-small btn-secondary">Actualizar</button>
+      </div>
+      <p class="hint" id="storage-mode-hint"></p>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Participante</th>
+              <th>Puntuación</th>
+              <th>Porcentaje</th>
+              <th>Fecha</th>
+            </tr>
+          </thead>
+          <tbody id="scores-tbody">
+            <tr>
+              <td colspan="5" class="empty-row">Cargando puntuaciones...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
